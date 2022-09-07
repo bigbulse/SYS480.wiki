@@ -16,7 +16,7 @@ The page field can be easily exploited to dump /etc/passwd
 <img width="559" alt="image" src="https://user-images.githubusercontent.com/59936853/188970499-af8227dd-743d-4465-8a61-aebde4cd4894.png">
 
 ### Remote File Inclusion
-Leveraging the PHP server to include a remote file with arbitrary code.
+Leveraging the PHP server to include a remote file with arbitrary code. This is done by including a url to remote server.
 
 This is possible with the following flag in the php.ini file:
 `allow_url_include = On`
