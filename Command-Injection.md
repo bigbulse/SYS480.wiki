@@ -3,7 +3,7 @@ Command injection is an attack in which the goal is execution of arbitrary comma
 https://owasp.org/www-community/attacks/Command_Injection#:~:text=Command%20injection%20is%20an%20attack,.)%20to%20a%20system%20shell.
 
 ### Example 
-Insecure web design allows for command injection using `;`.  The `;` is in essence a command separator.
+In this example, insecure web design allows for command injection using `;`.  The `;` is in essence a command separator.
 
 <img width="428" alt="image" src="https://user-images.githubusercontent.com/59936853/188977632-ed80b7ee-f890-44bc-bff9-ceb17c33e36b.png">
 
