@@ -1,4 +1,4 @@
-## PHP -S
+### PHP -S
 Built-in webserver that interprets php code.
 
 Start a php server with:
