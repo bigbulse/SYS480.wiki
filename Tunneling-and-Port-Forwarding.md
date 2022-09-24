@@ -2,7 +2,7 @@
 Using an SSH session to bind kali port to a remote port and forward communication through a tunnel
 
 ```bash
-ssh -N -L 0.0.0.0:9111:target-ip:python-server-port some.user@domain@target-ip
+ssh -N -L 0.0.0.0:9111:127.0.0.1:python-server-port some.user@domain@target-ip
 ```
 - N means don't execute a remote command
 - L binds kali local address 0.0.0.0 port 9111 to Python server port on the remote target
