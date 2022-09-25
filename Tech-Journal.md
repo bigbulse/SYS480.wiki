@@ -8,3 +8,9 @@
 6. `use auxiliary/scanner/portscan/tcp` 
 7. `use auxiliary/scanner/ssh/ssh_version`
 8. `use auxiliary/scanner/http/http_version`
+9. ssh into box -> curl http://10.0.6.51/
+10. wget http://10.0.6.51/websvn/
+11. check version -> https://www.exploit-db.com/exploits/50042
+12. Edit script to use Boromir .6 ip
+13. start nc on boromir -> run script against http://10.0.6.51/websvn/
+14. achieve reverse shell
