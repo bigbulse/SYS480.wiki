@@ -14,3 +14,7 @@
 12. Edit script to use Boromir .6 ip
 13. start nc on boromir -> run script against http://10.0.6.51/websvn/
 14. achieve reverse shell
+15. cat /etc/svn-auth-users
+16. throw hash into hashcat
+17 ssh as boromir
+18. su root
