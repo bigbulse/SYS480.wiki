@@ -42,6 +42,7 @@ for string in buffer:
 ![image](https://user-images.githubusercontent.com/59936853/201421186-6b64d960-0520-435f-b604-369203277439.png)
 
 Running bert.exe with Immunity Debugger shows how the application was impacted. The EIP value was overwritten to 41414141. This is hex for AAAA.
+
 ![image](https://user-images.githubusercontent.com/59936853/201421555-325cc2d0-edf6-4234-b9f9-98fe87936df1.png)
 
 
